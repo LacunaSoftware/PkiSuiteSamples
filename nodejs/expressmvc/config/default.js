@@ -28,8 +28,8 @@ module.exports = {
 		//     >>>> PASTE YOUR REST PKI ACCESS TOKEN BELOW <<<<
 		// ========================================================
 
-		accessToken: 'jVKhLLbskhYRYo4G-Wufun4yhmCj_gzW2WfbDWBZ8MVBdiI4uIdXQ3n5BVF__M24Y2DbMuWbUdXLD9i7nb37v0Lwz3LRbkCJqAiUlxvm2FO4Rp2VdbGg4_K64LXdQoYl-GbKjr2ZQK898WdaXl2Z7-_sGV8aOrdHmyaDiceacHXbxOEY6BAj2WmQw2y73WDG2H1s-wuOoRHFyMMhii_99DKqq_fsEDPTRZlH_xh5j0YnbLwTXkHxzQS2fe3mji7T5IA3RvStUkQpS2BGUZpv-tIE2Blo-mCs4u4_QwrytP58Ik3F1Ckp4xk8zcFkiHtrgk9WmqmK0j8jXumD81GszY8S9ZNNJqF1DfhEL0qqTuCiZ-UrCMtf43VWKXRWlQ32j1kcO91pJ73BX47DY4AGu7fXY-Kw_urgnvF4eAPB0dkZg_trC1KooVo6oG7VdSseZwWsYenxHG7HELIBAO-SOBvZ2iCCxy84e1yyNOFhRU2F1JMI6UY_qkxd7X7hxrRlcETo6A',
-		// This is a TRIAL token. It will be expired at 31/12/2026.
+		accessToken: 'LHDjOTrN6FgbpExfHRhPNLby4sig447tZ0Mo8DYITIla_ZkTRNYA5bhnfeT6U54gFTaeCyIqigsZtvB6PwjWZTmHmYPD81lbEbde78EkGIx_229mVl_JbNPrr3_Oz1eVEYgocLiciebIxDomEzTFfyL-JKUD3Qsxg4aVE8JHONI9H_D3ytrGF-9-I35xttbLlAOsBy7JCJz8fRowHu0AB9Hl9b9EfcbRNN6132yQpUkN79ryjBxasSXZOlm_xJiDVUgub3N_0z9VDgc2qOckTUgCSKyiN7ExjCY6pYI6dI_Dnt4kgMXCoSV23NBNlxHGxZ9heKHYOuluL4X9KOJjsITQDj48-z3PIYpOcX7IOdNSQdXfoSE94qY2clSPOKonEwRzcgSlLD3v2o_GKdnNQZ8C8zZVQMsQfXSTQod0Xg_ZisU0RVSSeHQHXvLfMO6JNBed-7Xe3wh7uBR34x-P1LImgBvrj1mOLJ6NBboB4dut8XREwqw9FAjlbyqx-5L1jUyzzg',
+		// This is a TRIAL token. It will be expired at 31/01/2027.
 		// If the REST PKI sample doesn't work, please contact our support by email: suporte@lacunasoftware.com
 
 		// In order to use this sample on a "on premises" installation of
@@ -45,7 +45,7 @@ module.exports = {
 		// ========================================================
 		//     >>>> PASTE YOUR REST PKI CORE API KEY BELOW <<<<
 		// ========================================================
-		apiKey: 'pkisuitesamples01|aefd6b6a4aafd744bbf3818effca3a7c4a326bc5641bb450df7a4797ab967a77',
+		apiKey: 'pkisuitesamples02|dcc470696a1c6548af3265f4a6d73efa2066d67a907f87a8d3f2a8239f0ab5d3',
 
 		// In order to use this sample on a "on premises" installation of
 		// REST PKI Core, fill the field below with the URL address of your REST PKI Core
@@ -66,8 +66,8 @@ module.exports = {
 		// ========================================================
 		//     >>>> PASTE YOUR AMPLIA API KEY BELOW <<<<
 		// ========================================================
-		apiKey: 'pkisuitesamples01|df8c6d65a6f3944eacb9acf56ae9ddb1dbfa4cf528c69280260a71bb941959c2',
-	// This is a TRIAL API key to use Amplia. It will expire at 31/12/2026.
+		apiKey: 'pkisuitesamples02|f1638d354035dc4e834edeba78f9d95bc442e09b967d06730805cf3b255fab03',
+	// This is a TRIAL API key to use Amplia. It will expire at 31/01/2027.
 		// If the Amplia's samples do not work please contact our support by email:
 		// suporte@lacunasoftware.com
 		//
